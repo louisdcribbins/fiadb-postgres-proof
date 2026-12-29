@@ -103,4 +103,4 @@ Database Description and User Guide* (FIADB User Guide).
 
 This is an independent project, not produced or endorsed by the USDA Forest Service.
 
-Author: Louis D Cribbins
+Author: Louis D Cribbins. Code is MIT licensed (see `LICENSE`); FIADB data is public domain and not included in this repository.
