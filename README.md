@@ -24,7 +24,7 @@ Michigan FIADB, downloaded from the FIA DataMart on 29 December 2026 (`SQLite_FI
 SHA-256 `3a5b37fa24f45cd0f56dd9a6a42a6cc25a042b49ac39f4ffdab6c6a48e6f830a`), loaded into PostgreSQL 17.
 
 **1. Every table matches.** 115 tables, 13,461,009 rows, 0 mismatches
-([full table](results/reconciliation.md)). The load took 13.5 minutes on a laptop; 2,942 columns were
+([full table](results/reconciliation.md)). The load took 13.5 minutes and the full reconciliation about 18 minutes on one ordinary computer; 2,942 columns were
 typed from the stored data (1,096 double precision, 1,048 bigint, 798 text).
 
 **2. Estimates are identical in both databases** ([full table](results/estimates.md)). Differences are
