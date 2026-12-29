@@ -1,0 +1,13 @@
+[project]
+name = "fiadb-postgres-proof"
+version = "0.1.0"
+description = "Moves the public FIADB (Michigan) into PostgreSQL and proves it with row-level reconciliation and FIA population estimates."
+requires-python = ">=3.13"
+dependencies = [
+    "psycopg[binary]>=3.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

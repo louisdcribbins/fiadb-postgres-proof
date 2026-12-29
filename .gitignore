@@ -1,0 +1,10 @@
+data_raw/
+data/
+.venv/
+__pycache__/
+*.zip
+*.db
+.env
+load.log
+estimates.log
+reconcile.log
